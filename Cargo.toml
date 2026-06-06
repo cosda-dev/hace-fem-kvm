@@ -1,0 +1,16 @@
+[package]
+name = "hace-fem-kvm"
+version = "0.1.0"
+edition = "2021"
+description = "Key-Value Memory Cache for Hacedle inference engine"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/hace-org/hace"
+
+[features]
+default = ["std"]
+std = []
+no_std = []
+
+[dependencies]
+
+[dev-dependencies]
